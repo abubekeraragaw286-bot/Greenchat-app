@@ -6,10 +6,18 @@
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "backgroundColor": "#0B0B0D",
-    "ios": { "supportsTablet": false, "bundleIdentifier": "com.abubeker21s.chat" },
-    "android": { "package": "com.abubeker21s.chat" },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.abubeker21s.chat"
+    },
+    "android": {
+      "package": "com.abubeker21s.chat"
+    },
     "extra": {
-      "eas": { "projectId": "7d3c37e3-b6ad-45e6-8390-be0bffe83b7d" }
-    }
+      "eas": {
+        "projectId": "7d3c37e3-b6ad-45e6-8390-be0bffe83b7d"
+      }
+    },
+    "owner": "abubeker21s-team"
   }
 }

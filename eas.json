@@ -1,11 +1,18 @@
 {
-  "cli": { "version": ">= 12.0.0" },
+  "cli": {
+    "version": ">= 12.0.0",
+    "appVersionSource": "remote"
+  },
   "build": {
     "preview": {
       "distribution": "internal",
       "node": "20.18.0",
-      "android": { "buildType": "apk" }
+      "android": {
+        "buildType": "apk"
+      }
     },
-    "production": { "node": "20.18.0" }
+    "production": {
+      "node": "20.18.0"
+    }
   }
 }
